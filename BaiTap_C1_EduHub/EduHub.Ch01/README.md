@@ -71,6 +71,5 @@ EduHub.Ch01/
 
 Chương trình `Program.cs` mô phỏng trọn vẹn luồng nghiệp vụ từ lúc khởi tạo CLB *"Tech Club"*, thêm 3 thành viên, tạo sự kiện *"Workshop AI"*, đăng ký & xác nhận tham dự, thực hiện check-in, xuất báo cáo tổng hợp cho đến kiểm thử ngoại lệ nghiệp vụ.
 
-*(Lưu ý: Thay thế đường dẫn bên dưới bằng ảnh chụp màn hình console thực tế của bạn lưu trong thư mục `docs/`)*
-
 ![Kết quả chạy Console App EduHub](docs/demo-output.png)
+![Kết quả chạy Console App EduHub](docs/demo-output_2.png)
