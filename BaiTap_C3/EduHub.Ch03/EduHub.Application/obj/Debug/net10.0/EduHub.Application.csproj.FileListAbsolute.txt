@@ -1,0 +1,16 @@
+D:\TrongNghia\NAM HOC 26-27\PTPMHĐT\BaiTap\IN421106-PhatTrienPhanMemHuongDoiTuong\BaiTap_C3\EduHub.Ch03\EduHub.Application\bin\Debug\net10.0\EduHub.Application.deps.json
+D:\TrongNghia\NAM HOC 26-27\PTPMHĐT\BaiTap\IN421106-PhatTrienPhanMemHuongDoiTuong\BaiTap_C3\EduHub.Ch03\EduHub.Application\bin\Debug\net10.0\EduHub.Application.dll
+D:\TrongNghia\NAM HOC 26-27\PTPMHĐT\BaiTap\IN421106-PhatTrienPhanMemHuongDoiTuong\BaiTap_C3\EduHub.Ch03\EduHub.Application\bin\Debug\net10.0\EduHub.Application.pdb
+D:\TrongNghia\NAM HOC 26-27\PTPMHĐT\BaiTap\IN421106-PhatTrienPhanMemHuongDoiTuong\BaiTap_C3\EduHub.Ch03\EduHub.Application\bin\Debug\net10.0\EduHub.Domain.dll
+D:\TrongNghia\NAM HOC 26-27\PTPMHĐT\BaiTap\IN421106-PhatTrienPhanMemHuongDoiTuong\BaiTap_C3\EduHub.Ch03\EduHub.Application\bin\Debug\net10.0\EduHub.Domain.pdb
+D:\TrongNghia\NAM HOC 26-27\PTPMHĐT\BaiTap\IN421106-PhatTrienPhanMemHuongDoiTuong\BaiTap_C3\EduHub.Ch03\EduHub.Application\obj\Debug\net10.0\EduHub.Application.csproj.AssemblyReference.cache
+D:\TrongNghia\NAM HOC 26-27\PTPMHĐT\BaiTap\IN421106-PhatTrienPhanMemHuongDoiTuong\BaiTap_C3\EduHub.Ch03\EduHub.Application\obj\Debug\net10.0\EduHub.Application.GeneratedMSBuildEditorConfig.editorconfig
+D:\TrongNghia\NAM HOC 26-27\PTPMHĐT\BaiTap\IN421106-PhatTrienPhanMemHuongDoiTuong\BaiTap_C3\EduHub.Ch03\EduHub.Application\obj\Debug\net10.0\EduHub.Application.AssemblyInfoInputs.cache
+D:\TrongNghia\NAM HOC 26-27\PTPMHĐT\BaiTap\IN421106-PhatTrienPhanMemHuongDoiTuong\BaiTap_C3\EduHub.Ch03\EduHub.Application\obj\Debug\net10.0\EduHub.Application.AssemblyInfo.cs
+D:\TrongNghia\NAM HOC 26-27\PTPMHĐT\BaiTap\IN421106-PhatTrienPhanMemHuongDoiTuong\BaiTap_C3\EduHub.Ch03\EduHub.Application\obj\Debug\net10.0\EduHub.Application.csproj.CoreCompileInputs.cache
+D:\TrongNghia\NAM HOC 26-27\PTPMHĐT\BaiTap\IN421106-PhatTrienPhanMemHuongDoiTuong\BaiTap_C3\EduHub.Ch03\EduHub.Application\obj\Debug\net10.0\EduHub.Application.sourcelink.json
+D:\TrongNghia\NAM HOC 26-27\PTPMHĐT\BaiTap\IN421106-PhatTrienPhanMemHuongDoiTuong\BaiTap_C3\EduHub.Ch03\EduHub.Application\obj\Debug\net10.0\EduHub.A.77F9212D.Up2Date
+D:\TrongNghia\NAM HOC 26-27\PTPMHĐT\BaiTap\IN421106-PhatTrienPhanMemHuongDoiTuong\BaiTap_C3\EduHub.Ch03\EduHub.Application\obj\Debug\net10.0\EduHub.Application.dll
+D:\TrongNghia\NAM HOC 26-27\PTPMHĐT\BaiTap\IN421106-PhatTrienPhanMemHuongDoiTuong\BaiTap_C3\EduHub.Ch03\EduHub.Application\obj\Debug\net10.0\refint\EduHub.Application.dll
+D:\TrongNghia\NAM HOC 26-27\PTPMHĐT\BaiTap\IN421106-PhatTrienPhanMemHuongDoiTuong\BaiTap_C3\EduHub.Ch03\EduHub.Application\obj\Debug\net10.0\EduHub.Application.pdb
+D:\TrongNghia\NAM HOC 26-27\PTPMHĐT\BaiTap\IN421106-PhatTrienPhanMemHuongDoiTuong\BaiTap_C3\EduHub.Ch03\EduHub.Application\obj\Debug\net10.0\ref\EduHub.Application.dll
